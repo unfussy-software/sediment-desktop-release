@@ -3,6 +3,29 @@
     <channel>
         <title>Sediment</title>
         <item>
+            <title>0.59.0</title>
+            <pubDate>Tue, 15 Dec 2026 11:26:40 +0000</pubDate>
+            <sparkle:version>105</sparkle:version>
+            <sparkle:shortVersionString>0.59.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>
+:root{color-scheme:light dark;--i1:rgba(0,0,0,.85);--i2:rgba(0,0,0,.6);--hl:rgba(0,0,0,.09)}
+@media (prefers-color-scheme: dark){:root{--i1:rgba(255,255,255,.9);--i2:rgba(255,255,255,.6);--hl:rgba(255,255,255,.12)}}
+body{margin:0;padding:16px 20px 18px;color:var(--i1);font:400 14px/1.45 -apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--hl)}
+h2{margin:0;font:600 20px/1.2 -apple-system,BlinkMacSystemFont,sans-serif}
+time,.tally{color:var(--i2);font:400 11.5px/1.3 -apple-system,BlinkMacSystemFont,sans-serif;font-variant-numeric:tabular-nums}
+p{margin:0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.92em}
+.tally{margin-top:14px}
+</style>
+<header><h2>0.59.0</h2><time datetime="2026-12-15">15 December 2026</time></header>
+<p>Quiet Mode puts your shelf in a small floating bar, a saved collection is now a named group of tags, and what you pin or archive in Sediment Reader reaches your Mac.</p>
+<p class="tally">7 new · 1 changed</p>
+]]></description>
+            <enclosure url="https://github.com/unfussy-software/sediment-desktop-release/releases/download/v0.59.0/Sediment-0.59.0.zip" length="14645987" type="application/octet-stream" sparkle:edSignature="Vj1mXvYrTemDeKvCDB4a6UFlthboyMwkvd9GRKBYKZLU2q5gWFqccznarsY7JGMM6vo5E5HfIWbhHDXUJbMHDQ=="/>
+        </item>
+        <item>
             <title>0.58.1</title>
             <pubDate>Thu, 10 Dec 2026 13:04:17 +0000</pubDate>
             <sparkle:version>104</sparkle:version>
@@ -47,29 +70,6 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.92em}
 <p class="tally">3 new · 3 changed · 3 fixed</p>
 ]]></description>
             <enclosure url="https://github.com/unfussy-software/sediment-desktop-release/releases/download/v0.58.0/Sediment-0.58.0.zip" length="13459567" type="application/octet-stream" sparkle:edSignature="rNH5SRegq88Oy1bX8IFJfoFo1cecbUzRgVRA3EL77lN9nLBCUvCB/bO/Gkf/dsJa9iQ+iMJfw1lQeM1q27+0BQ=="/>
-        </item>
-        <item>
-            <title>0.57.0</title>
-            <pubDate>Fri, 04 Dec 2026 10:56:44 +0000</pubDate>
-            <sparkle:version>102</sparkle:version>
-            <sparkle:shortVersionString>0.57.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-:root{color-scheme:light dark;--i1:rgba(0,0,0,.85);--i2:rgba(0,0,0,.6);--hl:rgba(0,0,0,.09)}
-@media (prefers-color-scheme: dark){:root{--i1:rgba(255,255,255,.9);--i2:rgba(255,255,255,.6);--hl:rgba(255,255,255,.12)}}
-body{margin:0;padding:16px 20px 18px;color:var(--i1);font:400 14px/1.45 -apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased}
-header{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--hl)}
-h2{margin:0;font:600 20px/1.2 -apple-system,BlinkMacSystemFont,sans-serif}
-time,.tally{color:var(--i2);font:400 11.5px/1.3 -apple-system,BlinkMacSystemFont,sans-serif;font-variant-numeric:tabular-nums}
-p{margin:0}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.92em}
-.tally{margin-top:14px}
-</style>
-<header><h2>0.57.0</h2><time datetime="2026-12-04">4 December 2026</time></header>
-<p>Pages now remember what you do in them, in the shelf window and in their own, your shelf comes to Claude Code's @ menu and a /shelf pane, the command line gains search, read and connect, and a large shelf takes much less memory once Sediment has read it in again.</p>
-<p class="tally">8 new · 3 changed</p>
-]]></description>
-            <enclosure url="https://github.com/unfussy-software/sediment-desktop-release/releases/download/v0.57.0/Sediment-0.57.0.zip" length="12537227" type="application/octet-stream" sparkle:edSignature="kS6H6khiA3wpmOFiVbkMxly58lVaJKbb2IA3dW3Js7hYcQE4PcqXfrFsXezoyLyvD35OJWs92pfvuSt6KgQJBA=="/>
         </item>
         <item>
             <title>0.41.0</title>
